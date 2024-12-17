@@ -46,27 +46,20 @@ alternativo:
 - o gestor tenta remover um quarto que está reservado
 - aparece uma mensagem de erro a dizer que o quarto não pode ser apagado por ter uma reserva ativa
 
+//////////
         
+# Visualizar sugestões de quartos para reservas
+
+ator: gestor, funcionário e utilizador
+principal:
+- quando um utilizador está na página de reserva de quartos este tem que submeter certos dados, como a localização do hotel, os dias de check-in e check-out, e o número de pessoas que pretendem usufruir do quarto, especificando quantos são adultos/crianças.
+- depois de submeter os dados, aparece uma lista com todos os quartos disponíveis que cumprem os requisitos pedidos, podendo ser ordenados por preço e/ou proximidade da localização submetida.
+- quando um utilizador clica num desses quartos sugeridos, é reencaminhado para a página de reserva de quartos, onde pode ver com mais detalhes o quarto escolhido, e se quiser, fazer a reserva.
+-
+
+alternativo:
+- caso nenhum quarto esteja disponível, deve informar o utilizador que de momento o hotel está indisponível, mostrando a data disponível mais próxima.
         
-#############################################################
-
-## MANUTENÇÃO DOS QUARTOS
-
-### atores: gestor e funcionário
-principal:
-- o gestor ou o funcionário querem ver que quartos estão em manutenção e que tipo de manutenção
-######
-- na aba de manutenção aparecem duas listagens, uma com a listagem de todos os quartos em manutenção no momento e outra listagem com quartos que necessitem de manutenção 
-#######
-- caso queiram ver a manutenção de um quarto mais detalhadamente, selecionam no quarto onde vai aparecer as informações do quarto e o tipo de manutenção que ele necessita
-
-## REGISTAR MANUTENÇÃO
-
-### atores: gestor e funcionário
-principal:
-- no inicio da listagem referida anterior, há um botao de "Registar nova manutenção" onde depois vai aparecer uma página de registo de manutenção onde o ator preenche com o nr do quarto e indica o tipo de manutenção que o quarto necessita
--após estar tudo preenchido, o ator carrega no botão de confirmar aparece uma mensagem de confirmação de registo  
-- a partir daí o quarto em manutenção fica visivel para os gestores e os funcionários
 
 
-## REGISTAR OCUPAÇÃO DE QUARTO
+# 
