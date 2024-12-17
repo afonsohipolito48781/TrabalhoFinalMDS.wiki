@@ -4,23 +4,23 @@ Existem 3 tipos de utilizadores: GESTOR, FUNCIONÁRIO e HÓSPEDE.
 
 ## GESTOR:
 
-- criar, editar e remover quartos ###
-- especificar as características do quarto ###
-- verificar que quartos precisam de manutenção e o tipo de manutenção ###
-- registar todas as manutenções que são realizadas aos quartos (ver melhor a interpertação porque eu acho que só os funcionários deviam fazer isto)
-- gestão de reservas de hotel
-- registar a ocupação de cada quarto  ???
-- registo de ocorrências
+- Deve criar, editar e remover quartos
+- Deve especificar as características do quarto
+- Deve verificar que quartos precisam de manutenção e o tipo de manutenção 
+- Registar todas as manutenções que são realizadas aos quartos
+- Deve fazer a gestão de reservas de hotel
+- Registar a ocupação de cada quarto 
+- Deve fazer registo de ocorrências
         
 ## FUNCIONÁRIO:
         
-- verificar que quartos precisam de manutenção e o tipo de manutenção ###
-- registar todas as manutenções que são realizadas aos quartos ###
-- registar a ocupação de cada quarto   ???
-- registo de ocorrências
+- Deve verificar que quartos precisam de manutenção e o tipo de manutenção 
+- Deve registar todas as manutenções que são realizadas aos quartos
+- Deve registar a ocupação de cada quarto  
+- Deve fazer registo de ocorrências
         
 ## HÓSPEDE:
 
-- reservar um quarto e todas essas operações
-- registo de ocorrências
-- verificar disponabilidades de quartos
+- Deve reservar um quarto, com todas as suas opções e específicações
+- Deve poder fazer registo de ocorrências
+- Deve verificar disponabilidades de quartos
