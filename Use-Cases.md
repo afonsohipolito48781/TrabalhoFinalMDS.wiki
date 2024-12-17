@@ -31,7 +31,8 @@ Na listagem dos quartos existentes, referida no ponto anterior, o gestor clica n
 Após o gestor ter finalizado as edições, aparece uma mensagem a pedir a credêncial de gestor. Quando concluir a edição, aparece uma mensagem de confirmação da edição do quarto. A partir daí todos os utilizadores conseguem visualizar o quarto com as mudanças feitas.
 
 Alternativo:
-- Por fazer
+- Caso a confirmação por parte do gestor não seja feita, nenhuma alteração será executada.
+- Enquanto o gestor não preencher todos os campos pedidos, não será possível confirmar a edição do quarto.
 
 <br>
 
@@ -66,10 +67,10 @@ Alternativo:
 Ator(es): gestor e funcionário
 
 Descrição:
-Quando se seleciona um quarto para ver a manutenção mais detalhadamente, existe um botao de "Registar Nova Manutenção" onde vai aparecer o Nr do quarto selecionado e todas as manutenções que ele necessita com check boxes. O ator seleciona então quais as manutenções que já foram realizadas e carrega no botão de confirmar. Ao confirmar aparece uma mensagem a pedir a credencial de gestor ou funcionário, e o sistema guarda a data, a hora e quem confirmou a manutenção do quarto. Caso o quarto tenha tido todas as manutenções em falta feitas, o quarto deixa de estar visivel na listagem dos quartos que necessitam de manutenção, no entanto, se o quarto ainda tiver manutenções pendentes então o quarto ainda vai estar visível na listagem.
+Quando se seleciona um quarto para ver a manutenção mais detalhadamente, existe um botao de "Registar Nova Manutenção" onde vai aparecer o nº do quarto selecionado e todas as manutenções que ele necessita com check boxes. O ator seleciona então quais as manutenções que já foram realizadas e carrega no botão de confirmar. Ao confirmar aparece uma mensagem a pedir a credencial de gestor ou funcionário, e o sistema guarda a data, a hora e quem confirmou a manutenção do quarto. Caso o quarto tenha tido todas as manutenções em falta feitas, o quarto deixa de estar visível na listagem dos quartos que necessitam de manutenção, no entanto, se ainda tiver manutenções pendentes então continua visível na listagem.
 
 Alternativo:
-- Por fazer
+- Quando não há manutenções a fazer, a listagem de quartos que requerem manutenção está vazia e como tal a página informa que está tudo em ordem.
 
 <br>
 
@@ -99,6 +100,7 @@ No lado do hóspede do sistema, é possivel criar reservas de quartos. Para isto
 
 Alternativo:
 - O utilizador não indicou os seus dados corretamente, aparece uma mensagem de erro com o motivo do erro.
+- Se o utilizador tentar reservar quartos para uma data inválida, como por exemplo para o passado, o pedido é recusado.
 
 <br>  
    
@@ -118,8 +120,10 @@ Alternativo:
 Ator(es): Todos os Utilizadores
 
 Descrição:
-Durante a estadia de um hóspede, o gestor ou funcionário pode registar uma ocorrência como por exemplo comportamentos menos apropriados por parte dos hóspedes. Já os hóspedes podem fazer queixas, por inúmeras razões. Ambas estas ocorrências ficam registadas no histórico da estadia.
+Durante a estadia de um hóspede, o gestor ou funcionário podem registar uma ocorrência como por exemplo comportamentos menos apropriados por parte dos hóspedes. Já os hóspedes podem fazer queixas, por inúmeras razões, registando também uma nova ocorrência. Ambas estas ocorrências ficam registadas no histórico da estadia.
 
+Alternativo:
+- Não há alternativa, ou é escrita uma ocorrência, que será guardada no histórico de cada estadia, ou não é escrita nenhuma ocorrência.
 
 <br>
 
