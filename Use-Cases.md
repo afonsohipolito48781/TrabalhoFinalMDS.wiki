@@ -54,12 +54,30 @@ ator: gestor, funcionário e utilizador
 principal:
 - quando um utilizador está na página de reserva de quartos este tem que submeter certos dados, como a localização do hotel, os dias de check-in e check-out, e o número de pessoas que pretendem usufruir do quarto, especificando quantos são adultos/crianças.
 - depois de submeter os dados, aparece uma lista com todos os quartos disponíveis que cumprem os requisitos pedidos, podendo ser ordenados por preço e/ou proximidade da localização submetida.
-- quando um utilizador clica num desses quartos sugeridos, é reencaminhado para a página de reserva de quartos, onde pode ver com mais detalhes o quarto escolhido, e se quiser, fazer a reserva.
--
+- além disso, cada reserva pode ser pesquisada pela tipologia do quarto, por número total de quartos e/ou pelo número de hóspedes por quarto.
+- quando um utilizador clica num desses quartos sugeridos, é reencaminhado para a página de reserva de quartos, onde pode ver com mais detalhes o quarto escolhido, e se quiser, fazer a reserva de imediato.
 
 alternativo:
 - caso nenhum quarto esteja disponível, deve informar o utilizador que de momento o hotel está indisponível, mostrando a data disponível mais próxima.
         
 
 
-# 
+## Reservar quarto
+### ator: gestor, funcionário e utilizador
+principal:
+- para uma reserva ser feita o(s) hóspede(s) deve(m) estar registado(s) no sistema
+- após escolher o quarto, o utilizador pode fazer a reserva
+- após fazer a reserva o utilizador deve esperar a confirmação do gestor ou funcionário
+
+alternativo:
+- caso ainda não esteja registado no sistema, o hóspede deve preencher um formulário online com os seus dados pessoais ou fazer o registo no balcão do hotel, com a ajuda de um funcionário ou gestor.
+- a reserva pode ser feita diretamente pelo gestor ou funcionário, não precisando de uma segunda confirmação 
+
+
+## Registar hóspede
+### ator: gestor, funcionário e utilizador
+principal:
+- o utilizador deve preencher um formulário online com os seus dados pessoais
+
+alternativo:
+- o gestor ou o funcionário podem fazer o registo pelo utilizador
