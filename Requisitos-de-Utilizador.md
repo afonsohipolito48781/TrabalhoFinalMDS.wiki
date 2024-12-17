@@ -1,6 +1,8 @@
-Existem 3 tipos de utilizadores: GESTOR, FUNCIONÁRIO e HÓSPEDE
+# Requisitos de Utilizador
 
-# GESTOR:
+Existem 3 tipos de utilizadores: GESTOR, FUNCIONÁRIO e HÓSPEDE.
+
+## GESTOR:
 
 - criar, editar e remover quartos ###
 - especificar as características do quarto ###
@@ -10,14 +12,14 @@ Existem 3 tipos de utilizadores: GESTOR, FUNCIONÁRIO e HÓSPEDE
 - registar a ocupação de cada quarto  ???
 - registo de ocorrências
         
-# FUNCIONÁRIO:
+## FUNCIONÁRIO:
         
 - verificar que quartos precisam de manutenção e o tipo de manutenção ###
 - registar todas as manutenções que são realizadas aos quartos ###
 - registar a ocupação de cada quarto   ???
 - registo de ocorrências
         
-# HÓSPEDE:
+## HÓSPEDE:
 
 - reservar um quarto e todas essas operações
 - registo de ocorrências
