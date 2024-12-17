@@ -41,6 +41,6 @@ Depois de cada estadia, é possível registar a avaliação dos hóspedes. Esta 
 
 <br><br>
 
-Por fim temos o nosso relatório:
+# Relatório
 ### [Relatório](Relatório)
 
