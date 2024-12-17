@@ -55,7 +55,7 @@ Ator(es): Gestor e Funcionário
 
 Descrição:
 O gestor ou o funcionário querem ver que quartos estão em manutenção e que tipo de manutenção têm.
-Na página inicial do sistema, na aba de "Manutenção", aparece a listagem de quartos que estão em manutenção no momento. Existe um botão nesta página que faz aparecer um forms onde é possível registar um novo quarto para manutenção. O ator insere o Nr do quarto e o tipo de manutenção que este necessita. Após confirmar o registo do quarto, aparece uma mensagem de confirmação e esse quarto fica disponível na listagem dos quartos que necessitam manutenção. Caso o ator queria ver a manutenção de um quarto mais detalhadamente, seleciona o quarto e aparece as informações do quarto e o tipo de manutenção que ele necessita.
+Na página inicial do sistema, na aba de "Manutenção", aparece a listagem de quartos que estão em manutenção no momento. Existe um botão nesta página que faz aparecer um forms onde é possível registar um novo quarto para manutenção. O ator insere o nº do quarto e o tipo de manutenção que este necessita. Após confirmar o registo do quarto, aparece uma mensagem de confirmação e esse quarto fica disponível na listagem dos quartos que necessitam manutenção. Caso o ator queria ver a manutenção de um quarto mais detalhadamente, seleciona o quarto e aparece as informações do quarto e o tipo de manutenção que ele necessita. Além disso, é mantido um histórico com o registo de todas as manutenções de cada quarto.
 
 Alternativo:
 - O ator tenta pôr um quarto na manutenção quando este tem reservas ativas. Aparece uma mensagem de erro a indicar que a ação não pode ser realizada pois o quarto está a ser utilizado.
@@ -86,7 +86,7 @@ Na página inicial do sistema, na aba das reservas, aparece uma listagem de toda
 - Método de pagamento e os seus dados;
 - Informações sobre o quarto que o hóspede pretende;
 
-Após ter preenchido tudo, o ator liga o hóspede ao quarto pretendido desde que este esteja livre na data pretendida do hóspede. O hóspede fica assim ligado a um Nr de reserva, que contem o Nr do quarto.
+Após ter preenchido tudo, o ator liga o hóspede ao quarto pretendido desde que este esteja livre na data pretendida do hóspede. O hóspede fica assim ligado a um nº de reserva, que contem o nº do quarto.
 Após estar tudo confirmado aparece uma mensagem a confirmar a criação da reserva.
 Também é possível validar reservas feitas pelos hóspedes.
 
