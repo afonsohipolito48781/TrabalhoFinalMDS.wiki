@@ -1,3 +1,5 @@
+## The Hotel ‐ 1º Trabalho de MDS
+
 Pretende-se criar um sistema de backend para a gestão de hoteis, nomeadamente no que diz respeito à gestão dos quartos disponíveis, da manutenção dos quartos e das estadias dos hóspedes.
 
 O sistema disponibiliza operações que permitem ao gestor criar, editar e remover quartos, especificar todas as características do quarto, incluindo a capacidade máxima de hóspedes, o número de camas, o tipo de vista (por exemplo serra ou mar), se tem cozinha ou não, o número de casas de banho e se tem ou não varanda. Qualquer uma das propriedades pode ser alterada a qualquer momento pelo gestor do sistema. Este tipo de gestão apenas pode ser efetuado pelo gestor do sistema.
