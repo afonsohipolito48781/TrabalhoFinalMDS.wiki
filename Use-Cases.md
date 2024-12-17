@@ -1,5 +1,8 @@
-# USE CASES
+# DIAGRAMA USE CASES
 
+![usecases](https://github.com/user-attachments/assets/f9e28561-294b-4747-adc9-3af26004a49a)
+
+# DESCRIÇÃO TEXTUAL
 ## UC 01: CRIAR QUARTO
 
 Ator(es): Gestor
