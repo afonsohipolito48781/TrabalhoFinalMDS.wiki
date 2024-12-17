@@ -20,7 +20,12 @@ Depois de cada estadia, é possível registar a avaliação dos hóspedes. Esta 
 
 <br><br>
 
-## Diagramas de Classes e Sequências
+## Diagramas de Use Cases, Classes e Sequências
+
+### Diagrama de Use Cases
+![Diagrama de Use Cases](https://github.com/user-attachments/assets/)
+
+<br><br>
 
 ### Diagrama de Classes
 ![Diagrama de Classes](https://github.com/user-attachments/assets/1ba39195-fde5-4416-b09c-c3e7b092f7b8)
