@@ -9,9 +9,9 @@ De seguida temos as listas dos Requisitos e Use Cases.
 
 De seguida temos os diagramas de Classes e Sequências
 ### Diagrama de Classes
-![Diagrama de Classes](imagens/diagrama-de-classes.png)
+![Diagrama de Classes](https://github.com/afonsohipolito48781/TrabalhoFinalMDS/imagens/diagrama-de-classes.png)
 ### Diagrama de Sequências
-![Diagrama de Sequências](imagens/diagrama-de-sequencias.png)
+![Diagrama de Sequências](https://github.com/afonsohipolito48781/TrabalhoFinalMDS/imagens/diagrama-de-sequencias.png)
 
 <br><br>
 
