@@ -115,10 +115,11 @@ Alternativo:
 <br>
 
 ## UC 09: REGISTAR OCORRÊNCIA
-Ator(es): Gestor e Funcionário
+Ator(es): Todos os Utilizadores
 
 Descrição:
-Durante a estadia de um hóspede, o gestor ou funcionário pode registar uma ocorrência como por exemplo queixas dos hóspedes ou comportamentos menos apropriados por parte dos mesmos, ficando registado no histórico da estadia.
+Durante a estadia de um hóspede, o gestor ou funcionário pode registar uma ocorrência como por exemplo comportamentos menos apropriados por parte dos hóspedes. Já os hóspedes podem fazer queixas, por inúmeras razões. Ambas estas ocorrências ficam registadas no histórico da estadia.
+
 
 <br>
 
