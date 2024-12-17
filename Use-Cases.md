@@ -2,7 +2,7 @@
 
 ## CRIAR QUARTO
 
-ator: gestor
+### ator: gestor
 principal:
 - O gestor faz login utilizando a sua credencial de gestor, caso ainda não o tenha feito
 - Após o login o gestor deve poder criar um quarto onde insere todas as características do quarto, tais como:
@@ -18,7 +18,7 @@ alternativo:
 
 ## EDITAR QUARTO
 
-ator: gestor
+### ator: gestor
 principal:
 - O gestor faz login utilizando a sua credencial de gestor, caso ainda não o tenha feito
 - na listagem dos quartos existentes o gestor clica no quarto que pretende editar e faz as edições pretendidas
@@ -34,7 +34,7 @@ alternativo:
 
 ## REMOVER QUARTO
 
-ator: gestor
+### ator: gestor
 principal:
 - O gestor faz login utilizando a sua credencial de gestor caso ainda não o tenha feito
 - na listagem dos quartos existentes o gestor clica no quarto que pretende remover
@@ -52,7 +52,7 @@ alternativo:
 
 ## MANUTENÇÃO DOS QUARTOS
 
-atores: gestor e funcionário
+### atores: gestor e funcionário
 principal:
 - o gestor ou o funcionário querem ver que quartos estão em manutenção e que tipo de manutenção
 ######
@@ -62,7 +62,7 @@ principal:
 
 ## REGISTAR MANUTENÇÃO
 
-atores: gestor e funcionário
+### atores: gestor e funcionário
 principal:
 - no inicio da listagem referida anterior, há um botao de "Registar nova manutenção" onde depois vai aparecer uma página de registo de manutenção onde o ator preenche com o nr do quarto e indica o tipo de manutenção que o quarto necessita
 -após estar tudo preenchido, o ator carrega no botão de confirmar aparece uma mensagem de confirmação de registo  
