@@ -81,3 +81,12 @@ principal:
 
 alternativo:
 - o gestor ou o funcionário podem fazer o registo pelo utilizador
+
+
+## Avaliar estadia
+### ator: utilizador
+principal:
+- após a estadia, o utilizador pode avaliar a sua estadia, podendo escolher de 1 a 5 o quanto gostou do estabelecimento/hotel, do conforto do quarto e da limpeza, podendo ainda escrever alguma observação se quiser dar uma opinião extra.
+
+alternativo:
+- caso passem 30 dias desde o último dia da estadia, o utilizador já não consegue avaliar a sua estadia.
