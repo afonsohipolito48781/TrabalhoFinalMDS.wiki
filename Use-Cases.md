@@ -46,9 +46,9 @@ alternativo:
 - o gestor tenta remover um quarto que está reservado
 - aparece uma mensagem de erro a dizer que o quarto não pode ser apagado por ter uma reserva ativa
 
-//////////
+
         
-# Visualizar sugestões de quartos para reservas
+## Visualizar sugestões de quartos para reservas
 
 ator: gestor, funcionário e utilizador
 principal:
