@@ -24,24 +24,19 @@ Depois de cada estadia, é possível registar a avaliação dos hóspedes. Esta 
 
 ## Diagramas de Use Cases, Classes, Sequências e Atividade
 
-
 ### Diagrama de Use Cases
 [Diagrama de Use Cases](Use-Cases)
-
-<br>
 
 ### Diagrama de Classes
 [Diagrama de Classes](Diagrama-de-Classes)
 
-<br>
-
 ### Diagrama de Sequências
 [Diagrama de Sequências](Diagrama-de-Sequências)
 
-<br>
-
 ### Diagrama de Atividade
 [Diagrama de Atividade](Diagrama-de-Atividade)
+
+<br>
 
 Por fim temos o nosso relatório:
 ### [Relatório](Relatório)
