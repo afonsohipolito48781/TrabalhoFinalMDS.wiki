@@ -1,35 +1,31 @@
 # USE CASES
 
-## CRIAR QUARTO
+## UC01: CRIAR QUARTO
 
-### ator: gestor
-principal:
-- O gestor faz login utilizando a sua credencial de gestor, caso ainda não o tenha feito
-- Após o login o gestor deve poder criar um quarto onde insere todas as características do quarto, tais como:
-    - tipo de vista 
-    - que equipamentos tem
-    - quantos hóspedes pode alojar
-- apos o gestor ter finalizado as características, aparece uma mensagem a pedir a credêncial de gestor
-- após a criação do quarto aparece uma mensagem de confirmação de criação de quarto
-- a partir daí todos os utilizadores conseguem ver o quarto 
+### Ator(es): Gestor
+Descrição:
+O gestor faz login no sistema, caso ainda não o tenha feito. Após o login, o gestor carrega no botão de "Quartos", onde aparece uma listagem de todos os quartos do hotel. Para criar um quarto, o gestor carrega no botão "Criar Quarto" onde vai aparecer um forms onde insere todas as características do quarto, tais como:
 
-alternativo:
-- caso o gestor não consiga criar um quarto aparece uma mensagem de erro a indicar, ou não, o problema que fez com que a criação de quarto não pudesse ter sido concluida
+    - Tipo de vista;
+    - Que equipamentos tem;
+    - Quantos hóspedes pode alojar.
 
-## EDITAR QUARTO
+Após o gestor ter finalizado as características, aparece uma mensagem a pedir a credêncial de gestor. Após a criação do quarto aparece uma mensagem de confirmação de criação de quarto. A partir daí todos os utilizadores conseguem ver e ter acesso ao quarto no sistema.
 
-### ator: gestor
-principal:
-- O gestor faz login utilizando a sua credencial de gestor, caso ainda não o tenha feito
-- na listagem dos quartos existentes o gestor clica no quarto que pretende editar e faz as edições pretendidas
-    - tipo de vista 
-    - que equipamentos tem
-    - quantos hóspedes pode alojar
-- apos o gestor ter finalizado as edições, aparece uma mensagem a pedir a credêncial de gestor
-- quando concluir a edição, aparece uma mensagem de confirmação da edição do quarto
-- a partir daí todos os utilizadores conseguem visualizar o quarto com as mudanças feitas
+Alternativo:
+- Caso o gestor não consiga criar um quarto aparece uma mensagem de erro a indicar, o problema que fez com que a criação de quarto não pudesse ter sido concluida. Ex.: O gestor não indicou quantas camas o quarto tem.
 
-alternativo:
+## UC02: EDITAR QUARTO
+
+### Ator(res): Gestor
+Descrição:
+Na listagem dos quartos existentes, referida no ponto anterior, o gestor clica no quarto que pretende editar e faz as edições pretendidas:
+    - Tipo de vista;
+    - Que equipamentos tem;
+    - Quantos hóspedes pode alojar.
+Após o gestor ter finalizado as edições, aparece uma mensagem a pedir a credêncial de gestor. Quando concluir a edição, aparece uma mensagem de confirmação da edição do quarto. A partir daí todos os utilizadores conseguem visualizar o quarto com as mudanças feitas.
+
+Alternativo:
 - 
 
 ## REMOVER QUARTO
