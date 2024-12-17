@@ -4,11 +4,11 @@
 
 ### Ator(es): Gestor
 Descrição:
-O gestor faz login no sistema, caso ainda não o tenha feito. Após o login, o gestor carrega no botão de "Quartos", onde aparece uma listagem de todos os quartos do hotel. Para criar um quarto, o gestor carrega no botão "Criar Quarto" onde vai aparecer um forms onde insere todas as características do quarto, tais como:
-
-    - Tipo de vista;
-    - Que equipamentos tem;
-    - Quantos hóspedes pode alojar.
+O gestor faz login no sistema, caso ainda não o tenha feito. Após o login, o gestor carrega na aba dos "Quartos", onde aparece uma listagem de todos os quartos do hotel. Para criar um quarto, o gestor carrega no botão "Criar Quarto" onde vai aparecer um forms onde insere todas as características do quarto, tais como:
+- Tipo de vista;
+- Os equipamentos que possuí;
+- Quantos hóspedes pode alojar;
+- etc.
 
 Após o gestor ter finalizado as características, aparece uma mensagem a pedir a credêncial de gestor. Após a criação do quarto aparece uma mensagem de confirmação de criação de quarto. A partir daí todos os utilizadores conseguem ver e ter acesso ao quarto no sistema.
 
@@ -17,72 +17,88 @@ Alternativo:
 
 ## UC02: EDITAR QUARTO
 
-### Ator(res): Gestor
+### Ator(es): Gestor
 Descrição:
 Na listagem dos quartos existentes, referida no ponto anterior, o gestor clica no quarto que pretende editar e faz as edições pretendidas:
-    - Tipo de vista;
-    - Que equipamentos tem;
-    - Quantos hóspedes pode alojar.
+- Tipo de vista;
+- Que equipamentos tem;
+- Quantos hóspedes pode alojar.
+
 Após o gestor ter finalizado as edições, aparece uma mensagem a pedir a credêncial de gestor. Quando concluir a edição, aparece uma mensagem de confirmação da edição do quarto. A partir daí todos os utilizadores conseguem visualizar o quarto com as mudanças feitas.
 
 Alternativo:
 - 
 
-## REMOVER QUARTO
+## UC03: REMOVER QUARTO
 
-### ator: gestor
-principal:
-- O gestor faz login utilizando a sua credencial de gestor caso ainda não o tenha feito
-- na listagem dos quartos existentes o gestor clica no quarto que pretende remover
-- apos o gestor ter carregado no botão de remover, aparece uma mensagem a pedir a credêncial de gestor
-- após a remoção do quarto aparece uma mensagem de confirmação que o quarto x foi removido com sucesso
-- a partir daí esse quarto deixa de estar disponível para todos os utilizadores
+### Ator(es): Gestor
+Descrição:
+Na listagem dos quartos existentes o gestor seleciona o quarto que pretende remover, o gestor carrega no botão de remover e aparece uma mensagem a pedir a credêncial de gestor. Após a remoção do quarto aparece uma mensagem de confirmação que o quarto selecionado foi removido com sucesso. A partir daí, esse quarto deixa de estar disponível para todos os utilizadores.
 
-alternativo:
-- o gestor tenta remover um quarto que está reservado
-- aparece uma mensagem de erro a dizer que o quarto não pode ser apagado por ter uma reserva ativa
+Alternativo:
+- O gestor tenta remover um quarto que está reservado.
+- Aparece uma mensagem de erro a dizer que o quarto não pode ser apagado por ter uma reserva ativa.
 
+
+##UC04: MANUTENÇÃO DOS QUARTOS
+    
+Ator(es): Gestor e Funcionário
+Descrição:
+O gestor ou o funcionário querem ver que quartos estão em manutenção e que tipo de manutenção têm.
+Na página inicial do sistema, na aba de "Manutenção", aparece a listagem de quartos que estão em manutenção no momento. Existe um botão nesta página que faz aparecer um forms onde é possível registar um novo quarto para manutenção. O ator insere o Nr do quarto e o tipo de manutenção que este necessita. Após confirmar o registo do quarto, aparece uma mensagem de confirmação e esse quarto fica disponível na listagem dos quartos que necessitam manutenção. Caso o ator queria ver a manutenção de um quarto mais detalhadamente, seleciona o quarto e aparece as informações do quarto e o tipo de manutenção que ele necessita.
+
+Alternativo:
+- O ator tenta pôr um quarto na manutenção quando este tem reservas ativas. Aparece uma mensagem de erro a indicar que a ação não pode ser realizada pois o quarto está a ser utilizado.
+     
+        
+##UC05: REGISTAR MANUTENÇÃO
+    
+Ator(es): gestor e funcionário
+Descrição:
+Quando se seleciona um quarto para ver a manutenção mais detalhadamente, existe um botao de "Registar Nova Manutenção" onde vai aparecer o Nr do quarto selecionado e todas as manutenções que ele necessita com check boxes. O ator seleciona então quais as manutenções que já foram realizadas e carrega no botão de confirmar. Ao confirmar aparece uma mensagem a pedir a credencial de gestor ou funcionário, e o sistema guarda a data, a hora e quem confirmou a manutenção do quarto. Caso o quarto tenha tido todas as manutenções em falta feitas, o quarto deixa de estar visivel na listagem dos quartos que necessitam de manutenção, no entanto, se o quarto ainda tiver manutenções pendentes então o quarto ainda vai estar visível na listagem.
+
+Alternativo:
+-
+
+##UC06: REGISTAR OCUPAÇÃO DOS QUARTOS
+Ator(es): Gestor e Funcionário
+Descrição:
+Na página inicial do sistema, na aba das reservas, aparece uma listagem de todas as reservas ativas. O ator pode criar novas reservas, editar ou eliminar reservas. Também podem ver quantos quartos estão vagos e ocupados. Sempre que uma reserva é criada, editada ou eliminada o sistema guarda a data, a hora e quem fez. Para criar uma reserva, o ator carrega no botão de "Nova Reserva" e preenche com os dados do Hóspede:
+- Nome;
+- Email;
+- Telemóvel;
+- Cartão de Cidadão e outros dados pessoais necessários;
+- Método de pagamento e os seus dados;
+- Informações sobre o quarto que o hóspede pretende;
+
+Após ter preenchido tudo, o ator liga o hóspede ao quarto pretendido desde que este esteja livre na data pretendida do hóspede. O hóspede fica assim ligado a um Nr de reserva, que contem o Nr do quarto.
+Após estar tudo confirmado aparece uma mensagem a confirmar a criação da reserva.
+Também é possível validar reservas feitas pelos hóspedes.
+
+##UC07: RESERVAR UM QUARTO 
+Ator(es): Hóspede
+Descrição:
+No lado do hóspede do sistema, é possivel criar reservas de quartos. Para isto o hóspede deve preencher os dados necessários para criar uma reserva, desde dados pessoais a características do quarto e métodos de pagamento. O hóspede só poderá criar reservas em quartos que estão vagos nas datas que o hóspede preencheu. Após a criação da reserva esta ainda terá de ser validada por um funcionário ou gestor.
+
+Alternativo:
+- O utilizador não indicou os seus dados corretamente, aparece uma mensagem de erro com o motivo do erro.
 
         
-## Visualizar sugestões de quartos para reservas
+##UC08: VISUALIZAR SUGESTÕES DE QUARTOS PARA RESERVAS
 
-ator: gestor, funcionário e utilizador
-principal:
-- quando um utilizador está na página de reserva de quartos este tem que submeter certos dados, como a localização do hotel, os dias de check-in e check-out, e o número de pessoas que pretendem usufruir do quarto, especificando quantos são adultos/crianças.
-- depois de submeter os dados, aparece uma lista com todos os quartos disponíveis que cumprem os requisitos pedidos, podendo ser ordenados por preço e/ou proximidade da localização submetida.
-- além disso, cada reserva pode ser pesquisada pela tipologia do quarto, por número total de quartos e/ou pelo número de hóspedes por quarto.
-- quando um utilizador clica num desses quartos sugeridos, é reencaminhado para a página de reserva de quartos, onde pode ver com mais detalhes o quarto escolhido, e se quiser, fazer a reserva de imediato.
+Ator(es): Hóspede
+Descrição:
+Quando um utilizador está na página de reserva de quartos este tem que submeter certos dados como os dias de check-in e check-out e o número de pessoas que pretendem usufruir do quarto, especificando quantos são adultos/crianças. Após submeter os dados, aparece uma lista com todos os quartos disponíveis que cumprem os requisitos pedidos, podendo ser ordenados por preço. Além disso, cada reserva pode ser pesquisada pela tipologia do quarto e/ou pelo número de hóspedes por quarto. Quando um utilizador clica num desses quartos sugeridos, é reencaminhado para a página de reserva de quartos, onde pode ver com mais detalhes o quarto escolhido, e se quiser, fazer a reserva de imediato.
 
-alternativo:
-- caso nenhum quarto esteja disponível, deve informar o utilizador que de momento o hotel está indisponível, mostrando a data disponível mais próxima.
+Alternativo:
+- Caso nenhum quarto esteja disponível, deve informar o utilizador que de momento o hotel está indisponível, mostrando a data disponível mais próxima.
         
 
 
-## Reservar quarto
-### ator: gestor, funcionário e utilizador
-principal:
-- para uma reserva ser feita o(s) hóspede(s) deve(m) estar registado(s) no sistema
-- após escolher o quarto, o utilizador pode fazer a reserva
-- após fazer a reserva o utilizador deve esperar a confirmação do gestor ou funcionário
-
-alternativo:
-- caso ainda não esteja registado no sistema, o hóspede deve preencher um formulário online com os seus dados pessoais ou fazer o registo no balcão do hotel, com a ajuda de um funcionário ou gestor.
-- a reserva pode ser feita diretamente pelo gestor ou funcionário, não precisando de uma segunda confirmação 
-
-
-## Registar hóspede
-### ator: gestor, funcionário e utilizador
-principal:
-- o utilizador deve preencher um formulário online com os seus dados pessoais
-
-alternativo:
-- o gestor ou o funcionário podem fazer o registo pelo utilizador
-
-
-## Avaliar estadia
-### ator: utilizador
-principal:
-- após a estadia, o utilizador pode avaliar a sua estadia, podendo escolher de 1 a 5 o quanto gostou do estabelecimento/hotel, do conforto do quarto e da limpeza, podendo ainda escrever alguma observação se quiser dar uma opinião extra.
+##UC09: AVALIAR A ESTADIA
+Ator(es): Hóspede
+Descrição:
+Após a estadia, o utilizador pode avaliar a sua estadia, podendo escolher de 1 a 5 o quanto gostou do estabelecimento/hotel, do conforto do quarto e da limpeza, podendo ainda escrever alguma observação se quiser dar uma opinião extra.
 
 alternativo:
 - caso passem 30 dias desde o último dia da estadia, o utilizador já não consegue avaliar a sua estadia.
