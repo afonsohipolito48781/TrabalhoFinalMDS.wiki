@@ -1,5 +1,5 @@
 # Relatório - The Hotel
-### Trabalho realizado por Afonso Hipólito - 48781 e Rafaela Abade - 52246
+### Trabalho realizado por Afonso Hipólito (48781) e Rafaela Abade (52246)
 
 ## Introdução
 
@@ -44,5 +44,5 @@ A atividade escolhida para o Diagrama de Atividade foi novamente a operação de
 
 ## Conclusão
 
-
+Em suma, após a realização deste trabalho conseguimos perceber a importância da UC Metodologias e Desenvolvimento de Software, tanto para conseguirmos organizar os pontos necessários que o nosso programa tem que implementar, bem como para tornar um programa bem documentado e mais fácil de perceber, tanto para pessoas de fora, como para desenvolvedores que fariam o debug do programa.
 
