@@ -17,15 +17,17 @@ Este sistema foi desenvolvido para poder gerir um hotel. Para isso o sistema per
 
 ## Requisitos de Utilizador
 
+[Requisitos de Utilizador](Requisitos-de-Utilizador)
 
 ## Requisitos de Sistema
 
+[Requisitos de Sistema](Requisitos-de-Sistema)
 
 ## Diagrama de Use Cases
 
 Neste diagrama identificamos os atores principais (Gestor, Funcionário e Hóspede) juntamente com as suas interações com o sistema descritas nos pontos anteriores. Temos também a descrição textual destes Use Cases.
 
-![usecases](https://github.com/user-attachments/assets/e2b81217-40a8-40ae-816a-077a43c24af6)
+[Use Cases](Use-Cases)
 
 
 ## Diagrama de Classes
