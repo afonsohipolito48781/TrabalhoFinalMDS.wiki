@@ -16,6 +16,7 @@ Após o gestor ter finalizado as características, aparece uma mensagem a pedir 
 Alternativo:
 - Caso o gestor não consiga criar um quarto aparece uma mensagem de erro a indicar, o problema que fez com que a criação de quarto não pudesse ter sido concluida. Ex.: O gestor não indicou quantas camas o quarto tem.
 
+<br>
 ## UC 02: EDITAR QUARTO
 
 Ator(es): Gestor
@@ -31,6 +32,7 @@ Após o gestor ter finalizado as edições, aparece uma mensagem a pedir a cred�
 Alternativo:
 - Por fazer
 
+<br>
 ## UC 03: REMOVER QUARTO
 
 Ator(es): Gestor
@@ -42,7 +44,7 @@ Alternativo:
 - O gestor tenta remover um quarto que está reservado.
 - Aparece uma mensagem de erro a dizer que o quarto não pode ser apagado por ter uma reserva ativa.
 
-
+<br>
 ## UC 04: MANUTENÇÃO DOS QUARTOS
     
 Ator(es): Gestor e Funcionário
@@ -53,8 +55,8 @@ Na página inicial do sistema, na aba de "Manutenção", aparece a listagem de q
 
 Alternativo:
 - O ator tenta pôr um quarto na manutenção quando este tem reservas ativas. Aparece uma mensagem de erro a indicar que a ação não pode ser realizada pois o quarto está a ser utilizado.
-     
-        
+
+<br>     
 ## UC 05: REGISTAR MANUTENÇÃO
     
 Ator(es): gestor e funcionário
@@ -65,6 +67,7 @@ Quando se seleciona um quarto para ver a manutenção mais detalhadamente, exist
 Alternativo:
 - Por fazer
 
+<br>
 ## UC 06: REGISTAR OCUPAÇÃO DOS QUARTOS
 Ator(es): Gestor e Funcionário
 
@@ -81,6 +84,7 @@ Após ter preenchido tudo, o ator liga o hóspede ao quarto pretendido desde que
 Após estar tudo confirmado aparece uma mensagem a confirmar a criação da reserva.
 Também é possível validar reservas feitas pelos hóspedes.
 
+<br>
 ## UC 07: RESERVAR UM QUARTO 
 Ator(es): Hóspede
 
@@ -90,7 +94,7 @@ No lado do hóspede do sistema, é possivel criar reservas de quartos. Para isto
 Alternativo:
 - O utilizador não indicou os seus dados corretamente, aparece uma mensagem de erro com o motivo do erro.
 
-        
+<br>     
 ## UC 08: VISUALIZAR SUGESTÕES DE QUARTOS PARA RESERVAS
 
 Ator(es): Hóspede
@@ -101,14 +105,14 @@ Quando um utilizador está na página de reserva de quartos este tem que submete
 Alternativo:
 - Caso nenhum quarto esteja disponível, deve informar o utilizador que de momento o hotel está indisponível, mostrando a data disponível mais próxima.
 
-        
+<br>
 ## UC 09: REGISTAR OCORRÊNCIA
 Ator(es): Gestor e Funcionário
 
 Descrição:
 Durante a estadia de um hóspede, o gestor ou funcionário pode registar uma ocorrência como por exemplo queixas dos hóspedes ou comportamentos menos apropriados por parte dos mesmos, ficando registado no histórico da estadia.
 
-
+<br>
 ## UC 10: AVALIAR A ESTADIA
 Ator(es): Hóspede
 
