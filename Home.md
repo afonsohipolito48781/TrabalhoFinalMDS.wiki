@@ -1,11 +1,19 @@
-Aqui temos uma lista com todos os requisitos de utilizador.
+
+
+De seguida temos as listas dos Requisitos e Use Cases.
 ### [Requisitos de Utilizador](Requisitos-de-Utilizador)
-<br><br>
-Aqui temos uma lista com todos os requisitos de sistema.
 ### [Requisitos de Sistema](Requisitos-de-Sistema)
-<br><br>
-E aqui temos todos os use cases que utilizámos.
 ### [Use Cases](Use-Cases)
+
 <br><br>
+
+De seguida temos os diagramas de Classes e Sequências
 ### Diagrama de Classes
 ![Diagrama de Classes](Diagrama-de-Classes.png)
+### Diagrama de Sequências
+![Diagrama de Sequências](Diagrama-de-Sequências.png)
+
+<br><br>
+
+Por fim temos o nosso relatório:
+### [Relatório](Relatório)
