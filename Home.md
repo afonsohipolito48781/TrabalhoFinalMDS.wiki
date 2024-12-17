@@ -7,3 +7,5 @@ Aqui temos uma lista com todos os requisitos de sistema.
 E aqui temos todos os use cases que utilizámos.
 ### [Use Cases](Use-Cases)
 <br><br>
+### Diagrama de Classes
+![Diagrama de Classes](Diagrama-de-Classes)
