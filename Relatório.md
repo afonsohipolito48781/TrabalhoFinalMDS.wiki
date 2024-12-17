@@ -25,6 +25,9 @@ Este sistema foi desenvolvido para poder gerir um hotel. Para isso o sistema per
 
 Neste diagrama identificamos os atores principais (Gestor, Funcionário e Hóspede) juntamente com as suas interações com o sistema descritas nos pontos anteriores. Temos também a descrição textual destes Use Cases.
 
+![usecases](https://github.com/user-attachments/assets/e2b81217-40a8-40ae-816a-077a43c24af6)
+
+
 ## Diagrama de Classes
 Classes Principais:
 - Utilizador: Superclasse para os tipos de utilizador (gestor, funcionário e hóspede);
@@ -34,13 +37,19 @@ Classes Principais:
 - Estadia: Define a reserva de um hóspede, guardando todos os dados necessários da reserva;
 
 
+
 ## Diagrama de Sequências
 
 O diagrama de sequências que nós escolhemos serve para descrever o fluxo da operação de eliminar um quarto.
 
+![sequencia](https://github.com/user-attachments/assets/acb5cfcf-ec6f-42ec-bebc-978458654b2b)
+
+
 ## Diagrama de Atividades
 
 A atividade escolhida para o Diagrama de Atividade foi novamente a operação de eliminação de quartos.
+
+![atividade](https://github.com/user-attachments/assets/24cd16d0-cd39-4444-a8c8-ceba6f3e2dd8)
 
 ## Conclusão
 
