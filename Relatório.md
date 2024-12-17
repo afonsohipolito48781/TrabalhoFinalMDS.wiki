@@ -38,20 +38,20 @@ Classes Principais:
 - Reserva: Guarda o ID da estadia, do quarto e do utilizador, bem como a data da reserva;
 - Estadia: Define a reserva de um hóspede, guardando todos os dados necessários da reserva;
 
-
+[Diagrama de Classes](Diagrama-de-Classes)
 
 ## Diagrama de Sequências
 
 O diagrama de sequências que nós escolhemos serve para descrever o fluxo da operação de eliminar um quarto.
 
-![sequencia](https://github.com/user-attachments/assets/acb5cfcf-ec6f-42ec-bebc-978458654b2b)
+[Diagrama de Sequências](Diagrama-de-Sequências)
 
 
 ## Diagrama de Atividades
 
 A atividade escolhida para o Diagrama de Atividade foi novamente a operação de eliminação de quartos.
 
-![atividade](https://github.com/user-attachments/assets/24cd16d0-cd39-4444-a8c8-ceba6f3e2dd8)
+[Diagrama de Atividade](Diagrama-de-Atividade)
 
 ## Conclusão
 
