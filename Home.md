@@ -22,11 +22,11 @@ Depois de cada estadia, é possível registar a avaliação dos hóspedes. Esta 
 
 <br><br>
 
-## Diagramas de Use Cases, Classes e Sequências
+## Diagramas de Use Cases, Classes, Sequências e Atividade
 
 
 ### Diagrama de Use Cases
-![usecases](https://github.com/user-attachments/assets/1fd15714-5ad9-4ef7-9f13-d1c980be6bec)
+![Diagrama de Use Cases](https://github.com/user-attachments/assets/1fd15714-5ad9-4ef7-9f13-d1c980be6bec)
 
 <br>
 
@@ -36,12 +36,12 @@ Depois de cada estadia, é possível registar a avaliação dos hóspedes. Esta 
 <br>
 
 ### Diagrama de Sequências
-![sequencia](https://github.com/user-attachments/assets/11033afc-ee5f-4783-aa41-4782ba8c4c15)
+![Diagrama de Sequências](https://github.com/user-attachments/assets/11033afc-ee5f-4783-aa41-4782ba8c4c15)
 
 <br>
 
 ### Diagrama de Atividade
-![atividade](https://github.com/user-attachments/assets/ea975cc9-c6f5-47f7-9248-37fa507d179c)
+![Diagrama de Atividade](https://github.com/user-attachments/assets/ea975cc9-c6f5-47f7-9248-37fa507d179c)
 
 Por fim temos o nosso relatório:
 ### [Relatório](Relatório)
