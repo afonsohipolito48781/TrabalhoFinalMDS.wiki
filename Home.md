@@ -8,4 +8,4 @@ E aqui temos todos os use cases que utilizámos.
 ### [Use Cases](Use-Cases)
 <br><br>
 ### Diagrama de Classes
-![Diagrama de Classes](Diagrama-de-Classes)
+![Diagrama de Classes](Diagrama-de-Classes.png)
