@@ -100,10 +100,16 @@ Quando um utilizador está na página de reserva de quartos este tem que submete
 
 Alternativo:
 - Caso nenhum quarto esteja disponível, deve informar o utilizador que de momento o hotel está indisponível, mostrando a data disponível mais próxima.
+
         
+## UC 09: REGISTAR OCORRÊNCIA
+Ator(es): Gestor e Funcionário
+
+Descrição:
+Durante a estadia de um hóspede, o gestor ou funcionário pode registar uma ocorrência como por exemplo queixas dos hóspedes ou comportamentos menos apropriados por parte dos mesmos, ficando registado no histórico da estadia.
 
 
-## UC 09: AVALIAR A ESTADIA
+## UC 10: AVALIAR A ESTADIA
 Ator(es): Hóspede
 
 Descrição:
